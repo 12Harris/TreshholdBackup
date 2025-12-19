@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 935b66f76a979cf43a47ac4ee53dc56e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/_SharedAssets/Materials/Master.mat
+  uploadId: 685239

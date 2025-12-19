@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a4b37dd7e83d378459db74210b5f168e
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/FieldOfView/ExampleScene.unity
+  uploadId: 685239

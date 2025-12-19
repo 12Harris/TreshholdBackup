@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 5f85f90ecb3612c4285dc146bd9705b8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/DevelopmentTools/ExampleAssets/Scripts/GetObjectLayerMaskNameExample.cs
+  uploadId: 685239

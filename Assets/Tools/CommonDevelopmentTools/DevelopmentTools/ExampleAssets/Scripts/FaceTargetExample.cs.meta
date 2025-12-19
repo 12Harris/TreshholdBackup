@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 92968b7cabc12154bbfceb01ca7bfb82
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/DevelopmentTools/ExampleAssets/Scripts/FaceTargetExample.cs
+  uploadId: 685239

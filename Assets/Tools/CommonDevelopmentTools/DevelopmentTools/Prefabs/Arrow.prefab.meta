@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 47b236649023b124cb1d038e83cbb1b9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/DevelopmentTools/Prefabs/Arrow.prefab
+  uploadId: 685239

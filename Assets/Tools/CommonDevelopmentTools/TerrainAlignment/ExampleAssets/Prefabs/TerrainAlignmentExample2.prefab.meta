@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 52a92d498a5de834ea8d2428a49029f2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/TerrainAlignment/ExampleAssets/Prefabs/TerrainAlignmentExample2.prefab
+  uploadId: 685239

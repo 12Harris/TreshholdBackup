@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 473b71882be5b5b429b37ca6503fda0e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/DevelopmentTools/Scripts/DevelopmentTools.cs
+  uploadId: 685239

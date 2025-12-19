@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3d0adea295c27814f93a99007ff1c624
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/SoundPooling/Prefabs/Sound pooling
+    manager.prefab
+  uploadId: 685239

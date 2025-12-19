@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 88ea89a092a3e73498a3448d7508304f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/FieldOfView/ExampleAssets/ColorChanger.cs
+  uploadId: 685239

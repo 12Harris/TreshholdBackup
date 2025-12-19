@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: c5424f0fac758604698a92d96bf68edc
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/TerrainAlignment/ExampleAssets/Scripts/SimpleNavMeshMover.cs
+  uploadId: 685239

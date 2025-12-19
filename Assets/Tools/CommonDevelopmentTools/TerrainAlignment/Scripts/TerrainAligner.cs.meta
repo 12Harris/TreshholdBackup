@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 4fe51075f608dd648be19a0e371e8a2e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/TerrainAlignment/Scripts/TerrainAligner.cs
+  uploadId: 685239

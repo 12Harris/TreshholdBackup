@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d04803f82109d7d42b20ad373bdfe592
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/SoundPooling/ExampleAssets/Prefabs/Bullet.prefab
+  uploadId: 685239

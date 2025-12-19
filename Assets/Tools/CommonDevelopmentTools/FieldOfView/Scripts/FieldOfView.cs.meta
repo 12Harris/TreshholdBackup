@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 0b996066f54731a4ea95c752725386a3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/FieldOfView/Scripts/FieldOfView.cs
+  uploadId: 685239

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d81a848ead2bb5249a29411ba3564d5a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 236161
+  packageName: Common Development Tools
+  packageVersion: 1.0.2
+  assetPath: Assets/HeneGames/CommonDevelopmentTools/SoundPooling/ExampleAssets/Prefabs/Machine.prefab
+  uploadId: 685239
